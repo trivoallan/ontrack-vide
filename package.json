@@ -1,0 +1,15 @@
+{
+  "name": "ontrack-vide",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@trivoallan/ontrack": "file:../../../tmp/trivoallan-ontrack-0.8.0.tgz",
+    "engineering": "npm:@trivoallan/ontrack-engineering@^0.9.1"
+  }
+}
